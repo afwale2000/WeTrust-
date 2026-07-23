@@ -1,0 +1,6 @@
+{
+  "name": "AgriBlock Carbon Protocol",
+  "description": "Transparent, blockchain-powered carbon credit & farming verification platform meeting ESP standards with AI assessment and audit trails.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
